@@ -39,11 +39,7 @@ ResearchAgent/
 ├── requirements.txt             # Python dependencies
 ├── .env                         # API key (not committed)
 │
-├── mcp_report.md                # Sample output: Model Context Protocol
-├── react_report.md              # Sample output: ReAct pattern
-├── vectordb_comparison.md       # Sample output: ChromaDB vs Pinecone
-├── frameworks_comparison.md     # Sample output: LangChain vs LlamaIndex vs CrewAI
-└── claude_ai_releases_report.md # Sample output: Claude model release history
+└── model_context_protocol_report.md  # Sample output: Model Context Protocol
 ```
 
 | File | Description |
@@ -132,7 +128,7 @@ question = """Research LangChain, LlamaIndex, and CrewAI.
               Compare their main use cases and save to frameworks_comparison.md"""
 
 # Track a topic
-question = "Research the Model Context Protocol (MCP) and save a summary report."
+question = "Research the Model Context Protocol (MCP) and save a summary report as model_context_protocol_report.md"
 ```
 
 ---
